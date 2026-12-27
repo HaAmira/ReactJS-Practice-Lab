@@ -43,7 +43,7 @@ function FetchApiData() {
 
     return (
         <>
-            <Navbar ti/>
+            <Navbar title={"Fetch API Data"}/>
 
             <div className="flex flex-wrap justify-center">
                 {data.map((item) => (
