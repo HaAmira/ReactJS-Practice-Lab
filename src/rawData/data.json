@@ -5,5 +5,11 @@
     "title": "Counter",
     "description": "A simple counter application that allows users to increment, decrement, and reset a numerical value.",
     "route": "/counter"
+  },
+    {
+    "id": 2,
+    "title": "Fetch API Data",
+    "description": "An application that fetches data from a REST API and displays the results with loading and error handling.",
+    "route": "/fetchApiData"
   }
 ]
