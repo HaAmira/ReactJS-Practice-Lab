@@ -13,5 +13,12 @@
     "difficulty": "Medium",
     "description": "An application that fetches data from a REST API and displays the results with loading and error handling.",
     "route": "/fetchApiData"
+  },
+  {
+    "id": 3,
+    "title": "Search Filter",
+    "difficulty": "Easy",
+    "description": "An application that allows users to search through a list of items and filter results based on their search input.",
+    "route": "/searchFilter"
   }
 ]
