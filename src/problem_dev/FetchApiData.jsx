@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Navbar from "../component/Navbar";
+import Title from "../component/Title";
 
 function FetchApiData() {
     const [data, setData] = useState([]);
@@ -38,37 +39,46 @@ function FetchApiData() {
         fetchData();
     }, []);
 
-    if (loading) return <p>Loading...</p>;
-    if (error) return <p>Error: {error}</p>;
+    // if (loading) return <p>Loading...</p>;
+    // if (error) return <p>Error: {error}</p>;
 
     return (
         <>
-            <Navbar title={"Fetch API Data"}/>
+            {/* <Navbar title={"Fetch API Data"}/> */}
+            <Title title={"Fetch API Data"}/>
 
-            <div className="flex flex-wrap justify-center">
-                {data.map((item) => (
-                    <div
-                        className="border-2 p-4 m-4 w-xs rounded-md"
-                        key={item.article_id || item.link}
-                    >
-                        <h2>{item.title.slice(0, 120)} {item.description.length > 120 && "..."}</h2>
-
-                        <p className="text-gray-600">
-                            {item.description.slice(0, 120)}
-                            {item.description.length > 120 && "..."}
-                        </p>
-
-                        <a
-                            href={item.link}
-                            className="text-blue-500 hover:underline"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Read More
-                        </a>
-                    </div>
-                ))}
-            </div>
+            {loading ? (
+                    <p className="my-15">Loading...</p>
+                ) : (error? (
+                    <p>Error: {error}</p>
+                    ) : (
+                        <div className="flex flex-wrap justify-center">
+                            {data.map((item) => (
+                                <div
+                                    className="border-2 p-4 m-4 w-xs rounded-md"
+                                    key={item.article_id || item.link}
+                                >
+                                    <h2>{item.title.slice(0, 120)} {item.description.length > 120 && "..."}</h2>
+                            
+                                    <p className="text-gray-600">
+                                        {item.description.slice(0, 120)}
+                                        {item.description.length > 120 && "..."}
+                                    </p>
+                            
+                                    <a
+                                        href={item.link}
+                                        className="text-blue-500 hover:underline"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Read More
+                                    </a>
+                                </div>
+                            ))}
+                        </div>
+                    )
+                )
+            }
         </>
     );
 }
