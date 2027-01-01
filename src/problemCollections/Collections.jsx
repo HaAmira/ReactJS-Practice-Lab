@@ -32,6 +32,7 @@ import {
 
 import { Link } from "react-router-dom";
 import data from '../rawData/data.json';
+import Navbar from "../component/Navbar";
 
 
 function Collections() {
@@ -39,40 +40,6 @@ function Collections() {
     <div className="bg-[#080e1c] text-slate-100 p-3">
 
       <div className="mx-auto overflow-hidden rounded-2xl">
-
-        {/* Navbar */}
-        <nav className="flex items-center justify-between px-5 py-4 border-b border-slate-700">
-
-          <Link to="/" className="flex items-center gap-3">
-            <div className="bg-blue-900/50 p-2.5 rounded-xl">
-              <GraduationCap
-                size={32}
-                className="text-blue-400"
-              />
-            </div>
-
-            <h1 className="text-xl sm:text-2xl font-bold">
-              CodePrep<span className="text-blue-500">Hub</span>
-            </h1>
-          </Link>
-
-          <div className="flex items-center gap-3 sm:gap-5">
-            <Link to="/" className="text-slate-300 hover:text-blue-400">
-              Home
-            </Link>
-
-            <a href="#problems" className="text-slate-300 hover:text-blue-400">
-              Problems
-            </a>
-
-            {/* <a
-              href="#problems"
-              className="hidden sm:block bg-blue-600 hover:bg-blue-700 px-4 py-3 rounded-xl font-semibold transition"
-            >
-              Start Practice
-            </a> */}
-          </div>
-        </nav>
 
         {/* Hero Section */}
         <section className="text-center px-5 py-8 sm:py-10">
@@ -90,12 +57,12 @@ function Collections() {
             and strengthen your interview skills.
           </p>
 
-          <a
-            href="#problems"
+          <Link
+            to="problems"
             className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 px-5 py-4 rounded-2xl font-semibold transition"
           >
             Explore Problems <ArrowRight size={19} />
-          </a>
+          </Link>
         </section>
 
         {/* Problems Section */}

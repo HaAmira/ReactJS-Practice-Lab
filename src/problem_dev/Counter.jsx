@@ -1,12 +1,14 @@
 import React, {useState} from 'react'
 import Navbar from '../component/Navbar';
+import Title from '../component/Title';
 
 function Counter() {
     const [count,setCount] = useState(0);
 
   return (
     <>
-        <Navbar title={"Counter App"}/>
+        {/* <Navbar title={"Counter App"}/> */}
+        <Title title={"Counter App"}/>
         <div>
             <p>{count}</p>
             <div>
