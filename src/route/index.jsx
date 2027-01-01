@@ -3,6 +3,7 @@ import App from '../App.jsx'
 import Collections from '../problemCollections/Collections.jsx'
 import Counter from '../problem_dev/Counter.jsx'
 import FetchApiData from '../problem_dev/FetchApiData.jsx'
+import SearchFilter from '../problem_dev/SearchFilter.jsx'
 import PageNotFound from '../component/PageNotFound.jsx'
 import ProblemCollections from '../component/ProblemCollections.jsx'
 
@@ -27,6 +28,10 @@ const route= createBrowserRouter([
             {
                 path: 'fetchApiData',
                 element: <FetchApiData/>
+            },
+            {
+                path: 'searchFilter',
+                element: <SearchFilter/>
             },
             {
                 path: '*',
