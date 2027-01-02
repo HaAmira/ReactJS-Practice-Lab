@@ -20,5 +20,12 @@
     "difficulty": "Easy",
     "description": "An application that allows users to search through a list of items and filter results based on their search input.",
     "route": "/searchFilter"
+  },
+  {
+    "id": 4,
+    "title": "Debounced Search",
+    "difficulty": "Medium",
+    "description": "A search application that uses debouncing to delay API requests or filtering until the user stops typing for a specified time.",
+    "route": "/debouncedSearch"
   }
 ]
