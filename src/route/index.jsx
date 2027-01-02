@@ -6,6 +6,7 @@ import FetchApiData from '../problem_dev/FetchApiData.jsx'
 import SearchFilter from '../problem_dev/SearchFilter.jsx'
 import PageNotFound from '../component/PageNotFound.jsx'
 import ProblemCollections from '../component/ProblemCollections.jsx'
+import DebouncedSearch from '../problem_dev/DebouncedSearch.jsx'
 
 
 const route= createBrowserRouter([
@@ -32,6 +33,10 @@ const route= createBrowserRouter([
             {
                 path: 'searchFilter',
                 element: <SearchFilter/>
+            },
+            {
+                path: 'debouncedSearch',
+                element: <DebouncedSearch/>
             },
             {
                 path: '*',
